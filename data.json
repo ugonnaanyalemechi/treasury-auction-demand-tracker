@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:50:34.586354+00:00",
+  "generated_at": "2026-12-12T12:01:49.978878+00:00",
   "row_count": 1777,
   "auctions": [
     {
@@ -28458,7 +28458,7 @@
     }
   ],
   "debt": {
-    "total_public_debt_outstanding": "$40,789,040,836,956.48",
-    "as_of": "2026-12-09"
+    "total_public_debt_outstanding": "$40,806,765,587,446.26",
+    "as_of": "2026-12-10"
   }
 }
