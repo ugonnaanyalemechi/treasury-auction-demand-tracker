@@ -1,39 +1,7 @@
 {
-  "generated_at": "2026-12-15T16:18:45.725713+00:00",
-  "row_count": 1775,
+  "generated_at": "2026-12-16T09:59:48.297152+00:00",
+  "row_count": 1773,
   "auctions": [
-    {
-      "cusip": "912796Q77",
-      "auction_date": "2021-12-16",
-      "security_type": "Bill",
-      "tenor": "4-Week",
-      "reopening": true,
-      "takedown": 0.5213276306417547,
-      "deviation": null,
-      "bid_dispersion": 0.9999999999999999,
-      "primary_dealer_accepted": "15639980000",
-      "comp_accepted": "29373482000",
-      "noncomp_accepted": "626807800",
-      "allocation_pctage": "42.380000",
-      "bid_to_cover_ratio": "3.060000",
-      "soma_accepted": "2050254600"
-    },
-    {
-      "cusip": "912796R84",
-      "auction_date": "2021-12-16",
-      "security_type": "Bill",
-      "tenor": "8-Week",
-      "reopening": true,
-      "takedown": 0.6297037087056345,
-      "deviation": null,
-      "bid_dispersion": 1.0000000000000002,
-      "primary_dealer_accepted": "15711337500",
-      "comp_accepted": "24764887500",
-      "noncomp_accepted": "185477700",
-      "allocation_pctage": "24.150000",
-      "bid_to_cover_ratio": "3.100000",
-      "soma_accepted": "1708545400"
-    },
     {
       "cusip": "912796F38",
       "auction_date": "2021-12-20",
@@ -1145,7 +1113,7 @@
       "tenor": "4-Week",
       "reopening": true,
       "takedown": 0.3548540686542106,
-      "deviation": -0.74315458427367,
+      "deviation": null,
       "bid_dispersion": 2.4999999999999996,
       "primary_dealer_accepted": "15905700000",
       "comp_accepted": "44185201200",
@@ -1161,7 +1129,7 @@
       "tenor": "8-Week",
       "reopening": true,
       "takedown": 0.3795644869902039,
-      "deviation": -0.8111067344001686,
+      "deviation": null,
       "bid_dispersion": 3.0000000000000027,
       "primary_dealer_accepted": "13284850000",
       "comp_accepted": "34816050000",
@@ -28426,7 +28394,7 @@
     }
   ],
   "debt": {
-    "total_public_debt_outstanding": "$40,808,018,192,972.59",
-    "as_of": "2026-12-11"
+    "total_public_debt_outstanding": "$40,813,138,718,473.76",
+    "as_of": "2026-12-14"
   }
 }
