@@ -1,55 +1,7 @@
 {
-  "generated_at": "2026-12-19T01:46:17.302008+00:00",
-  "row_count": 1773,
+  "generated_at": "2026-12-22T03:36:30.397641+00:00",
+  "row_count": 1770,
   "auctions": [
-    {
-      "cusip": "912796F38",
-      "auction_date": "2021-12-20",
-      "security_type": "Bill",
-      "tenor": "13-Week",
-      "reopening": true,
-      "takedown": 0.5168740629070679,
-      "deviation": null,
-      "bid_dispersion": 1.9999999999999998,
-      "primary_dealer_accepted": "30934975000",
-      "comp_accepted": "59363850000",
-      "noncomp_accepted": "486270600",
-      "allocation_pctage": "16.350000",
-      "bid_to_cover_ratio": "2.650000",
-      "soma_accepted": "2130113800"
-    },
-    {
-      "cusip": "912796R43",
-      "auction_date": "2021-12-20",
-      "security_type": "Bill",
-      "tenor": "26-Week",
-      "reopening": false,
-      "takedown": 0.4429503776269791,
-      "deviation": null,
-      "bid_dispersion": 1.9999999999999991,
-      "primary_dealer_accepted": "22147655000",
-      "comp_accepted": "49585908000",
-      "noncomp_accepted": "414399300",
-      "allocation_pctage": "35.890000",
-      "bid_to_cover_ratio": "2.850000",
-      "soma_accepted": "1810596600"
-    },
-    {
-      "cusip": "912810TC2",
-      "auction_date": "2021-12-21",
-      "security_type": "Bond",
-      "tenor": "20-Year",
-      "reopening": true,
-      "takedown": 0.14339944576114214,
-      "deviation": null,
-      "bid_dispersion": 4.200000000000004,
-      "primary_dealer_accepted": "2868000000",
-      "comp_accepted": "19998115000",
-      "noncomp_accepted": "1962300",
-      "allocation_pctage": "80.010000",
-      "bid_to_cover_ratio": "2.590000",
-      "soma_accepted": "2717198400"
-    },
     {
       "cusip": "912796Q85",
       "auction_date": "2021-12-23",
@@ -1161,7 +1113,7 @@
       "tenor": "13-Week",
       "reopening": true,
       "takedown": 0.41918684115713967,
-      "deviation": 0.012066416574350815,
+      "deviation": null,
       "bid_dispersion": 3.0000000000000027,
       "primary_dealer_accepted": "25092320000",
       "comp_accepted": "59247830000",
@@ -1177,7 +1129,7 @@
       "tenor": "26-Week",
       "reopening": false,
       "takedown": 0.31504008513364745,
-      "deviation": -1.3402430860435546,
+      "deviation": null,
       "bid_dispersion": 2.499999999999991,
       "primary_dealer_accepted": "16004372000",
       "comp_accepted": "50174300000",
@@ -5081,7 +5033,7 @@
       "tenor": "20-Year",
       "reopening": true,
       "takedown": 0.08645124423658372,
-      "deviation": -1.0582280267414819,
+      "deviation": null,
       "bid_dispersion": 3.600000000000003,
       "primary_dealer_accepted": "1037415000",
       "comp_accepted": "11940441500",
@@ -28394,7 +28346,7 @@
     }
   ],
   "debt": {
-    "total_public_debt_outstanding": "$40,859,375,553,777.73",
-    "as_of": "2026-12-17"
+    "total_public_debt_outstanding": "$40,858,694,366,824.34",
+    "as_of": "2026-12-18"
   }
 }
